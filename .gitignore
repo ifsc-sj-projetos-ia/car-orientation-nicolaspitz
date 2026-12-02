@@ -1,0 +1,51 @@
+# =============================================================================
+# Python & Ambientes Virtuais
+# =============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+
+# =============================================================================
+# Jupyter Notebooks & Google Colab
+# =============================================================================
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# =============================================================================
+# Datasets (Ignorar dados brutos/processados pesados, manter .gitkeep e examples)
+# =============================================================================
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# =============================================================================
+# Pesos de Modelos e Checkpoints Temporários
+# =============================================================================
+models/*.pth
+!models/best_car_orientation.pth
+models/*.pt
+models/*.keras
+models/*.h5
+models/*.onnx
+models/*.ckpt
+!models/.gitkeep
+
+# =============================================================================
+# Gradio, Logs e Sistema Operacional
+# =============================================================================
+.gradio/
+flagged/
+logs/
+runs/
+wandb/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
